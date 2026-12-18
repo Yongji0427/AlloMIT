@@ -1,0 +1,20 @@
+name: allomit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - setuptools
+  - wheel
+  - git
+  - pip:
+      - -r requirements-eval.txt
+      - lmdb==1.6.2
+      - transformers==4.51.3
+      - networkx
+      - selfies
+      - tqdm
+      - loguru
+      - iopath
+      - huggingface-hub<1
+      - pyyaml

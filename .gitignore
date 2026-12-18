@@ -1,0 +1,21 @@
+# Downloadable release assets and local runs
+/data/*
+!/data/test.txt
+!/data/train.txt
+/results/
+/weights/
+/outputs/
+/runs/
+*.tar.gz
+*.pt
+*.lmdb
+*.lmdb-lock
+*.safetensors
+*.parquet
+/configs/*.local.json
+SHA256SUMS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env

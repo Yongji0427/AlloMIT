@@ -1,0 +1,6 @@
+{
+  "upstream": "https://github.com/dptech-corp/Uni-Core.git",
+  "commit": "ace6fae1c8479a9751f2bb1e1d6e4047427bc134",
+  "patch": "disable-validation.patch",
+  "scope": "Skip validation dataset loading and validation subsets when --disable-validation is set."
+}
